@@ -1,1 +1,1 @@
-www.reyxnshcs.github.io
+reyxnshcs.github.io
